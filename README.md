@@ -38,10 +38,10 @@
 huzaifa@github
 
 OS:             Android 15 / Windows 11
-Device:         Realme 13 Pro+
-CPU:            Snapdragon 7s Gen 2
-GPU:            Adreno 710
-RAM:            8GB + 8GB Dynamic
+Device:         Uknown
+CPU:            Uknown 
+GPU:            Uknown 
+RAM:            Uknown 
 
 College:        Sister Nivedita University
 Degree:         B.Tech Cyber Security
