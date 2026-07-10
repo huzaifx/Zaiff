@@ -1,16 +1,14 @@
 <div align="center">
 
-# Huzaifa Afzal
+# Zaiff
 
 ```text
-
-██╗  ██╗██╗   ██╗███████╗ █████╗ ██╗███████╗ █████╗
-██║  ██║██║   ██║╚══███╔╝██╔══██╗██║██╔════╝██╔══██╗
-███████║██║   ██║  ███╔╝ ███████║██║█████╗  ███████║
-██╔══██║██║   ██║ ███╔╝  ██╔══██║██║██╔══╝  ██╔══██║
-██║  ██║╚██████╔╝███████╗██║  ██║██║██║     ██║  ██║
-╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═╝  ╚═╝╚═╝╚═╝     ╚═╝  ╚═╝
-
+███████╗ █████╗ ██╗███████╗███████╗
+╚══███╔╝██╔══██╗██║██╔════╝██╔════╝
+  ███╔╝ ███████║██║█████╗  █████╗
+ ███╔╝  ██╔══██║██║██╔══╝  ██╔══╝
+███████╗██║  ██║██║██║     ██║
+╚══════╝╚═╝  ╚═╝╚═╝╚═╝     ╚═╝
 ```
 
 </div>
@@ -27,7 +25,6 @@
      (|     | )
     /'\_   _/`\
     \___)=(___/
-
 ```
 
 </td>
@@ -35,20 +32,17 @@
 <td width="55%">
 
 ```text
-huzaifa@github
+zaiff@github
 
-OS:             Android 15 / Windows 11
-Device:         Uknown
-CPU:            Uknown 
-GPU:            Uknown 
-RAM:            Uknown 
+OS:             Android / Windows
+Role:           Student Developer
 
 College:        Sister Nivedita University
 Degree:         B.Tech Cyber Security
 
 IDE:            AndroidIDE
 Languages:      C, Java, Python
-Learning:       Unity, Ren'Py, Game Dev
+Learning:       Unity, Ren'Py, Game Development
 
 Location:       Kolkata, India
 Alias:          Zaiff
@@ -75,7 +69,7 @@ Frozen Frames - Unwritten Vow
 
 Developing:
 • Advanced Minecraft Deferred Lighting Pack
-• Mobile Shader Optimization for Adreno GPUs
+• Mobile Graphics Optimization
 • GreyZone Productivity App
 ```
 
@@ -99,26 +93,7 @@ Graphics:
 ├── PBR Shaders
 ├── Deferred Rendering
 ├── Render Dragon
-└── Mobile GPU Optimization
-```
-
----
-
-## Hardware
-
-```text
-Primary Device:
-Realme 13 Pro+
-
-CPU:
-Snapdragon 7s Gen 2
-
-GPU:
-Adreno 710
-
-Target:
-High-End Minecraft Graphics
-Optimized for Mobile Performance
+└── Mobile Graphics Optimization
 ```
 
 ---
@@ -133,7 +108,7 @@ The Grey Studio
 └── Independent Development Studio
 
 Minecraft Deferred Lighting
-└── Realistic Mobile Shader Pack
+└── Realistic Shader Pack
 
 GreyZone
 └── Focus & Productivity Application
@@ -162,9 +137,9 @@ GreyZone
 ## Contact
 
 ```text
-GitHub:     https://github.com/YOUR_USERNAME
-Email:      your@email.com
-Discord:    your_discord
+GitHub:     https://github.com/huzaifx
+Email:      rendering.....
+Discord:    rendering.....
 ```
 
 ---
