@@ -1,20 +1,29 @@
 <div align="center">
 
-# Zaiff
+# ZAIFF
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Cyber+Security+Student;Minecraft+Shader+Developer;Founder+of+The+Grey+Studio;Building+Frozen+Frames;Learning+Unity+and+Game+Development" />
+
+</div>
+
+---
+
+<div align="center">
 
 ```text
-       ███████╗ █████╗ ██╗███████╗███████╗
-       ╚══███╔╝██╔══██╗██║██╔════╝██╔════╝
-       ███╔╝ ███████║██║█████╗  █████╗
-     ███╔╝  ██╔══██║██║██╔══╝  ██╔══╝
- ███████╗██║  ██║██║██║     ██║
-   ╚══════╝╚═╝  ╚═╝╚═╝╚═╝     ╚═╝
+███████╗ █████╗ ██╗███████╗███████╗
+╚══███╔╝██╔══██╗██║██╔════╝██╔════╝
+  ███╔╝ ███████║██║█████╗  █████╗
+ ███╔╝  ██╔══██║██║██╔══╝  ██╔══╝
+███████╗██║  ██║██║██║     ██║
+╚══════╝╚═╝  ╚═╝╚═╝╚═╝     ╚═╝
 ```
 
 </div>
 
 <table>
 <tr>
+
 <td width="45%">
 
 ```text
@@ -25,6 +34,7 @@
      (|     | )
     /'\_   _/`\
     \___)=(___/
+
 ```
 
 </td>
@@ -40,22 +50,26 @@ Role:           Student Developer
 College:        Sister Nivedita University
 Degree:         B.Tech Cyber Security
 
-IDE:            AndroidIDE
 Languages:      C, Java, Python
-Learning:       Unity, Ren'Py, Game Development
+Learning:       Unity, Ren'Py
+Interests:      Graphics Programming
+                Shader Development
+                Game Development
 
 Location:       Kolkata, India
 Alias:          Zaiff
 Studio:         The Grey Studio
+GitHub:         huzaifx
 ```
 
 </td>
+
 </tr>
 </table>
 
 ---
 
-## About Me
+# About Me
 
 ```text
 > Cyber Security Student
@@ -67,29 +81,31 @@ Studio:         The Grey Studio
 Current Project:
 Frozen Frames - Unwritten Vow
 
-Developing:
+Currently Developing:
+
 • Advanced Minecraft Deferred Lighting Pack
 • Mobile Graphics Optimization
 • GreyZone Productivity App
+• Frozen Frames Visual Novel
 ```
 
 ---
 
-## Tech Stack
+# Tech Stack
 
 ```text
-Programming:
+Programming
 ├── C
 ├── Java
 ├── Python
 └── JSON
 
-Game Development:
+Game Development
 ├── Ren'Py
 ├── Unity (Learning)
 └── Minecraft Bedrock Modding
 
-Graphics:
+Graphics
 ├── PBR Shaders
 ├── Deferred Rendering
 ├── Render Dragon
@@ -98,7 +114,35 @@ Graphics:
 
 ---
 
-## Projects
+# GitHub Statistics
+
+<p align="center">
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=huzaifx&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huzaifx&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=huzaifx&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=huzaifx&theme=tokyo-night&hide_border=true"/>
+
+</p>
+
+---
+
+# Projects
 
 ```text
 Frozen Frames
@@ -116,41 +160,46 @@ GreyZone
 
 ---
 
-## GitHub Statistics
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight"/>
-
-</p>
-
----
-
-## Contact
+# Contact
 
 ```text
 GitHub:     https://github.com/huzaifx
-Email:      loading....
-Discord:    loading....
+Email:      Loading...
+Discord:    Loading...
+Website:    Loading...
 ```
 
 ---
 
-```text
-█████████████████████████████████████████████████████
+# GitHub Snake
 
-"Building immersive experiences,
-one frame at a time."
+> Requires GitHub Actions setup
 
-- The Grey Studio
-
-█████████████████████████████████████████████████████
+```md
+![snake gif](https://github.com/huzaifx/huzaifx/blob/output/github-contribution-grid-snake.svg)
 ```
+
+---
+
+<div align="center">
+
+```text
+██████████████████████████████████████████████████████████
+
+Building immersive experiences,
+one frame at a time.
+
+                - The Grey Studio
+
+██████████████████████████████████████████████████████████
+```
+
+</div>
+
+---
+
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username=huzaifx&label=Profile+Views&color=0e75b6&style=flat"/>
+
+</p>
